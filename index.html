@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="dv" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ވޯލްޑް ކަޕް 2026 | ލައިވް އަޕްޑޭޓްސް</title>
+    
+    <style>
+        /* Modern Sports Theme Variables */
+        :root {
+            --bg-color: #f4f7f9;
+            --text-dark: #111827;
+            --text-light: #6b7280;
+            --brand-primary: #0f172a; /* Deep modern navy */
+            --brand-accent: #10b981; /* Youthful neon green */
+            --card-bg: #ffffff;
+            --font-stack: 'Faruma', 'MV Faseyha', 'MV Boli', Tahoma, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            line-height: 2.2; /* Extra height for Dhivehi vowel markers (fili) */
+            font-size: 18px;
+            text-align: right;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Top Navigation Bar */
+        nav {
+            background-color: var(--brand-primary);
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #fff;
+            font-size: 1.8rem;
+            font-weight: bold;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo span {
+            color: var(--brand-accent);
+        }
+
+        .live-badge {
+            background-color: #ef4444; /* Alert red */
+            color: white;
+            font-size: 0.9rem;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-weight: bold;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.6; }
+            100% { opacity: 1; }
+        }
+
+        /* Main Content Area */
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            color: var(--brand-primary);
+            border-right: 4px solid var(--brand-accent);
+            padding-right: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* Individual Match Report Cards */
+        .match-card {
+            background: var(--card-bg);
+            border-radius: 16px;
+            padding: 25px 30px;
+            margin-bottom: 35px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .match-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+        }
+
+        .date-tag {
+            display: inline-block;
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            font-size: 0.95rem;
+            padding: 5px 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+
+        /* Scoreboard Header inside the card */
+        .match-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--brand-primary);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+        }
+
+        .teams {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .score {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--brand-accent);
+            background: rgba(255,255,255,0.1);
+            padding: 5px 20px;
+            border-radius: 8px;
+            direction: ltr; /* Keeps numbers formatted correctly */
+        }
+
+        /* The News Article Content */
+        .article-content p {
+            margin-bottom: 15px;
+            font-size: 1.15rem;
+            color: #374151;
+            text-align: justify; /* Popular in Dhivehi news styling */
+        }
+
+        .article-content p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 1rem;
+            border-top: 1px solid #e5e7eb;
+            margin-top: 50px;
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .match-header {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px;
+                padding: 20px;
+            }
+            .teams {
+                font-size: 1.6rem;
+            }
+            .score {
+                font-size: 2rem;
+            }
+            .article-content p {
+                font-size: 1.05rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Modern Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">ވޯލްޑް ކަޕް <span>26</span></a>
+            <div class="live-badge">ފަހުގެ ޚަބަރު</div>
+        </div>
+    </nav>
+
+    <main>
+        <h2 class="section-title">އެންމެ ފަހުގެ މެޗު ރިޕޯޓުތައް</h2>
+
+        <!-- AUTOMATION TARGET: Your Python script will insert new match cards here -->
+
+        <!-- Initial Placeholder Post -->
+        <article class="match-card">
+            <span class="date-tag">ވެބްސައިޓް ތައްޔާރުކުރުން</span>
+            <div class="match-header">
+                <div class="teams">ސިސްޓަމް - ރެޑީ</div>
+                <div class="score">1 - 0</div>
+            </div>
+            <div class="article-content">
+                <p>މި ވެބްސައިޓް މިހާރު ވަނީ ޚަބަރު ގެނެސްދިނުމަށް ފުރިހަމައަށް ތައްޔާރުވެފައެވެ. ގިޓްހަބް އެކްޝަންސް މެދުވެރިކޮށް މެޗުގެ ނަތީޖާ އެންޓަރ ކުރުމާއެކު، އާޓިފިޝަލް އިންޓެލިޖެންސް ބޭނުންކޮށްގެން އޮޓޮމެޓިކުން މިތަނަށް ޚަބަރުތައް އިތުރުވަމުން ދާނެއެވެ.</p>
+                <p>މި ސިސްޓަމް ފަރުމާކުރެވިފައިވަނީ ޒުވާނުންނާ ގުޅޭ، ކިޔާލަން ފަސޭހަ ދިވެހި ބަހުރުވައިން ޚަބަރުތައް ގެނެސްދޭ ގޮތަށެވެ.</p>
+            </div>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>އޮޓޮމެޓިކް ވޯލްޑް ކަޕް ނިއުސް ޕޯޓަލް &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
